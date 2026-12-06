@@ -1,0 +1,28 @@
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background: var(--color-selected-bg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+.summary-card__icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-brand);
+}
+.summary-card__category {
+  font-size: var(--font-size-display);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+}
+.summary-card__detail {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-subtle);
+}

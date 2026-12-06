@@ -1,0 +1,29 @@
+.lang-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  position: relative;
+  min-height: 56px;
+  padding: 0 var(--space-5);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+.lang-item--selected {
+  border-color: var(--color-selected);
+  background: var(--color-selected-bg);
+  color: var(--color-selected);
+}
+.lang-item svg {
+  position: absolute;
+  right: var(--space-4);
+}

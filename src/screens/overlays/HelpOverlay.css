@@ -1,0 +1,29 @@
+.help-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+.help-overlay__badge {
+  display: grid;
+  place-items: center;
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+.help-overlay__title {
+  margin: var(--space-2) 0 0;
+  font-size: var(--font-size-title);
+  font-weight: var(--font-weight-bold);
+}
+.help-overlay__sub {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-body);
+  color: var(--color-text-subtle);
+}
+.help-overlay .btn {
+  width: 100%;
+}

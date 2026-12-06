@@ -1,0 +1,19 @@
+.intensity-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.intensity-row > .option {
+  flex: 1 1 auto;
+}
+.intensity-dot {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+}
+.intensity-dot--0 { background: var(--color-pain-0); }
+.intensity-dot--1 { background: var(--color-pain-1); }
+.intensity-dot--2 { background: var(--color-pain-2); }
+.intensity-dot--3 { background: var(--color-pain-3); }
+.intensity-dot--4 { background: var(--color-pain-4); }

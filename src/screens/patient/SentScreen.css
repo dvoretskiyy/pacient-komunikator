@@ -1,0 +1,28 @@
+.sent {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+.sent__badge {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-full);
+  background: var(--color-positive-bg);
+  color: var(--color-positive);
+}
+.sent__title {
+  margin: 0;
+  font-size: var(--font-size-display);
+  font-weight: var(--font-weight-bold);
+}
+.sent__sub {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  color: var(--color-text-subtle);
+}

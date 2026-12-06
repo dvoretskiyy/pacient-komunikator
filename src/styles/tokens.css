@@ -1,0 +1,76 @@
+
+:root {
+  /* Farby — povrch a text */
+  --color-page-bg: #f5f5f5;        /* plocha mimo telefónu */
+  --color-bg: #ffffff;             /* pozadie obrazovky */
+  --color-surface: #ffffff;        /* karty, dlaždice */
+  --color-surface-hover: #f5f5f5;
+  --color-text: #1e1e1e;           /* hlavný text */
+  --color-text-subtle: #757575;    /* sekundárny text */
+  --color-on-brand: #f5f5f5;       /* text na tmavom tlačidle */
+  --color-on-danger: #ffffff;
+
+  /* Farby — čiary a stavy */
+  --color-border: #d9d9d9;
+  --color-border-strong: #b3b3b3;
+  --color-brand: #2c2c2c;          /* primárne tlačidlo (SDS neutral) */
+  --color-brand-hover: #1e1e1e;
+  --color-danger: #c00f0c;         /* SDS danger */
+  --color-danger-hover: #900b09;
+  --color-danger-bg: #fee9e7;
+  --color-positive: #14ae5c;       /* potvrdenie odoslania */
+  --color-positive-bg: #ebffee;
+  --color-selected: #0d99ff;       /* výber / fokus (SDS brand blue) */
+  --color-selected-bg: #e6f4ff;
+  --color-focus-ring: #0d99ff;
+  --color-track: #e6e6e6;          /* pozadie prepínača rolí */
+  --color-device-frame: #111111;   /* rám telefónu na desktope */
+
+  /* Farby — škála sily bolesti (zelená → červená) */
+  --color-pain-0: #14ae5c;
+  --color-pain-1: #8bc34a;
+  --color-pain-2: #f5a623;
+  --color-pain-3: #ef6c00;
+  --color-pain-4: #c00f0c;
+
+  /* Typografia */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-size-display: 28px;   /* súhrn – vybraná kategória */
+  --font-size-title: 24px;     /* nadpis obrazovky */
+  --font-size-tile: 26px;      /* názov dlaždice */
+  --font-size-lg: 20px;
+  --font-size-body: 17px;      /* zväčšené pre čitateľnosť */
+  --font-size-sm: 15px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.4;
+
+  /* Medzery (mierka 4) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Polomery */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* Tiene */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.24);
+
+  /* Rozmery zariadenia (iPhone-like) */
+  --device-width: 390px;
+  --device-height: 844px;
+
+  /* Minimálny dotykový cieľ (prístupnosť) */
+  --touch-target: 56px;
+}

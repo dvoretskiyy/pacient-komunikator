@@ -1,0 +1,47 @@
+.bodymap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.bodymap__figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+.bodymap__zone {
+  cursor: pointer;
+  transition: fill 0.15s ease;
+}
+.bodymap__zone:hover {
+  fill: var(--color-border-strong);
+}
+.bodymap__selected {
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-selected-bg);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-body);
+}
+.bodymap__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.bodymap__btn {
+  min-height: 56px;
+  padding: 0 var(--space-4);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.bodymap__btn:hover {
+  border-color: var(--color-border-strong);
+}
+.bodymap__btn--selected {
+  border-color: var(--color-selected);
+  background: var(--color-selected-bg);
+}

@@ -1,0 +1,52 @@
+.tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  width: 100%;
+  min-height: 104px;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.tile:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-hover);
+}
+.tile__icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: var(--color-selected-bg);
+  color: var(--color-brand);
+}
+.tile__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.tile__title {
+  font-size: var(--font-size-tile);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+.tile__subtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-subtle);
+}
+
+/* Zvýraznenie dlaždice, keď čaká otázka od zdravotníka */
+.tile--highlight {
+  border: 2px solid var(--color-selected);
+  background: var(--color-selected-bg);
+}
+.tile--highlight .tile__subtitle {
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+}
